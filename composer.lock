@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "64fbaf0510f769e329f04f6632b05042",
+    "content-hash": "eef697fff75a2ad4994734ff2e096934",
     "packages": [
         {
             "name": "psr/container",
@@ -9432,20 +9432,20 @@
         },
         {
             "name": "webware/webware-tools",
-            "version": "1.1.4",
+            "version": "2.1.1",
             "source": {
                 "type": "git",
                 "url": "https://github.com/webinertia/webware-tools.git",
-                "reference": "fad0bc28ac049364ade3ff26debc6cc7c1afc89b"
+                "reference": "ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/fad0bc28ac049364ade3ff26debc6cc7c1afc89b",
-                "reference": "fad0bc28ac049364ade3ff26debc6cc7c1afc89b",
+                "url": "https://api.github.com/repos/webinertia/webware-tools/zipball/ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff",
+                "reference": "ad79e6cba4abe1adc4b5c937efc28f8a21b2f7ff",
                 "shasum": ""
             },
             "require": {
-                "php": "~8.4.0 || ~8.5.0 || ~8.6.0"
+                "php": "~8.4.1 || ~8.5.0 || ~8.6.0"
             },
             "require-dev": {
                 "roave/security-advisories": "dev-master"
@@ -9470,10 +9470,10 @@
             ],
             "support": {
                 "issues": "https://github.com/webinertia/webware-tools/issues",
-                "source": "https://github.com/webinertia/webware-tools/tree/1.1.4"
+                "source": "https://github.com/webinertia/webware-tools/tree/2.1.1"
             },
-            "time": "2026-11-22T08:54:14+00:00",
-            "published-time": "2026-11-22T08:54:20+00:00"
+            "time": "2026-12-09T03:12:19+00:00",
+            "published-time": "2026-12-09T03:12:31+00:00"
         }
     ],
     "aliases": [],
